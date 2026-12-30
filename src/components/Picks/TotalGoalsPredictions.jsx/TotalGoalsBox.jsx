@@ -36,7 +36,7 @@ const TotalGoalsBox = ({ title, prediction, error, handler }) => {
             </span>
           </div>
 
-          {{error} && (
+          {error && (
             <div className="text-danger small mb-3">{error}</div>
           )}
 

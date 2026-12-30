@@ -14,7 +14,7 @@ import { generateEmptyGroupStagePicks } from "../../../utils/Picks/GroupStage/gr
 
 const useMarkGroupStage = ({ registerSave, markDirty, isSaving }) => {
   const [groupStagePicks, setGroupStagePicks] = useState(
-    useRef(generateEmptyGroupStagePicks()).current,
+    () => generateEmptyGroupStagePicks()
   );
 
   const [loading, setLoading] = useState(true);

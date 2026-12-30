@@ -16,35 +16,30 @@ const useUsers = () => {
   const navigate = useNavigate();
 
   useEffect(() => {
-    try {
-      const usersCollection = collection(db, "users");
+    const usersCollection = collection(db, "users");
 
-      const unsubscribe = onSnapshot(
-        usersCollection,
-        (snapshot) => {
-          const usersData = snapshot.docs
-            .map((doc) => ({ id: doc.id, ...doc.data() }))
-            .sort((a, b) =>
-              (a.firstName || "").localeCompare(b.firstName || "", undefined, {
-                sensitivity: "base",
-              }),
-            );
-          setUsers(usersData);
-          setLoading(false);
-        },
-        (err) => {
-          console.error("Error fetching users:", err);
-          setError("Failed to load users.");
-          setLoading(false);
-        },
-      );
+    const unsubscribe = onSnapshot(
+      usersCollection,
+      (snapshot) => {
+        const usersData = snapshot.docs
+          .map((doc) => ({ id: doc.id, ...doc.data() }))
+          .sort((a, b) =>
+            (a.firstName || "").localeCompare(b.firstName || "", undefined, {
+              sensitivity: "base",
+            }),
+          );
+        setUsers(usersData);
+        setError("");
+        setLoading(false);
+      },
+      (err) => {
+        console.error("Error fetching users:", err);
+        setError("Failed to load users.");
+        setLoading(false);
+      },
+    );
 
-      return () => unsubscribe();
-    } catch (err) {
-      console.error("Unexpected error fetching users:", err);
-      setError("Failed to load users.");
-      setLoading(false);
-    }
+    return () => unsubscribe();
   }, []);
 
   const handleViewPool = (user) => {

@@ -13,7 +13,7 @@ import { generateInitialStandings } from "../../../utils/Picks/Standings/standin
 
 const useMarkStandings = ({ registerSave, markDirty, isSaving }) => {
   const [standings, setStandings] = useState(
-    useRef(generateInitialStandings()).current,
+    () => generateInitialStandings()
   );
   const [thirdPlaceOrder, setThirdPlaceOrder] = useState([]);
   const thirdPlaceTeams = useMemo(

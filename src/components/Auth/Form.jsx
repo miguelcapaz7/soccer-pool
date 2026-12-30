@@ -1,11 +1,5 @@
-import { useState } from "react";
-
 const Form = ({ fields, form, buttonText, footer, showDivider }) => {
   const { formData, handleChange, handleSubmit, error, isSubmitting } = form;
-  const [revealed, setRevealed] = useState({});
-
-  const toggle = (name) =>
-    setRevealed((prev) => ({ ...prev, [name]: !prev[name] }));
 
   return (
     <form onSubmit={handleSubmit} noValidate>
@@ -19,29 +13,24 @@ const Form = ({ fields, form, buttonText, footer, showDivider }) => {
         </div>
       )}
 
-      {fields.map(({ name, type, placeholder, required, autoComplete }) => {
-        const isPassword = type === "password";
-        const inputType = isPassword && revealed[name] ? "text" : type;
-
-        return (
-          <div key={name} className="form-floating mb-3 position-relative">
-            <input
-              id={name}
-              name={name}
-              type={inputType}
-              placeholder={placeholder}
-              className="form-control px-3"
-              required={required}
-              autoComplete={autoComplete}
-              value={formData[name] ?? ""}
-              onChange={handleChange}
-              aria-invalid={Boolean(error)}
-              disabled={isSubmitting}
-            />
-            <label htmlFor={name} className="px-3">{placeholder}</label>
-          </div>
-        );
-      })}
+      {fields.map(({ name, type, placeholder, required, autoComplete }) => (
+        <div key={name} className="form-floating mb-3 position-relative">
+          <input
+            id={name}
+            name={name}
+            type={type}
+            placeholder={placeholder}
+            className="form-control px-3"
+            required={required}
+            autoComplete={autoComplete}
+            value={formData[name] ?? ""}
+            onChange={handleChange}
+            aria-invalid={Boolean(error)}
+            disabled={isSubmitting}
+          />
+          <label htmlFor={name} className="px-3">{placeholder}</label>
+        </div>
+      ))}
 
       <button
         type="submit"

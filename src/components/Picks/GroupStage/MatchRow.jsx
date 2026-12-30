@@ -2,7 +2,6 @@ import PickButtons from "./PickButtons";
 
 const MatchRow = ({
   matchId,
-  group,
   home,
   away,
   currentPick,

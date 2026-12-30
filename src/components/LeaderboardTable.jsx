@@ -28,11 +28,10 @@ const LeaderboardTable = ({
             </tr>
           </thead>
           <tbody>
-            {leaders.map((user, rowIndex) => (
+            {leaders.map((user) => (
               <tr key={user.id}>
                 {columns.map((col) => {
                   const isTotal = col === "total";
-                  const isRank = col === "placing"
                   const emphasized = isTotal || col === "placing";
                   return (
                     <td

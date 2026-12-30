@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 import logo from "../../../assets/images/world-cup-2026-logo.jpg";
 
 const Bracket = React.memo(
-  ({ bracket, handleSelectTeam, resetBracket, readOnly = false }) => {
+  ({ bracket, handleSelectTeam, readOnly = false }) => {
     const stages = useMemo(
       () => ["Round of 32", "Round of 16", "Quarter Finals", "Semi Finals"],
       [],

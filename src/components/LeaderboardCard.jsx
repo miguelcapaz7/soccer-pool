@@ -3,7 +3,6 @@ import "../assets/styles/Leaderboard.css"
 
 const LeaderboardCard = ({
   user,
-  rowIndex,
   columnHeaders,
   columns,
   primaryColumn,
