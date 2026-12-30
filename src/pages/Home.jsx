@@ -1,8 +1,6 @@
-import React from "react";
 import { useNavigate } from "react-router-dom";
 import GroupsData from "../data/GroupsData.js";
 import MainLayout from "../layouts/MainLayout.jsx";
-import Button from "../components/Button.jsx";
 import GroupTable from "../components/GroupTable.jsx";
 import HeroBanner from "../components/HeroBanner.jsx";
 import StatStrip from "../components/StatStrip.jsx";

@@ -1,5 +1,3 @@
-import React from "react";
-import Button from "../Button.jsx";
 import { useState } from "react";
 
 const Form = ({ fields, form, buttonText, footer, showDivider }) => {

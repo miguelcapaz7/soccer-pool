@@ -1,4 +1,3 @@
-import React, { useMemo } from "react";
 import Button from "../../../components/Button.jsx";
 import Bracket from "../../../components/Picks/KnockoutStage/Bracket.jsx";
 import useKnockoutStagePicks from "../../../hooks/Picks/KnockoutStage/useKnockoutStagePicks.js";

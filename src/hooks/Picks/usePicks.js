@@ -1,5 +1,5 @@
 import { useParams, useNavigate, useLocation } from "react-router-dom";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { getPickSteps } from "../../utils/Picks/picksUtils";
 import { useAuth } from "../../context/AuthContext";
 

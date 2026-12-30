@@ -1,4 +1,3 @@
-import React from "react";
 import GroupsData from "../../../data/GroupsData.js";
 import {
   getMatchId,

@@ -1,6 +1,3 @@
-import { useState, useEffect, useRef } from "react";
-import { doc, onSnapshot, setDoc } from "firebase/firestore";
-import { db } from "../../../../firebase";
 import LoadingSpinner from "../../../../components/LoadingSpinner";
 import TotalGoalsBox from "../../../../components/Picks/TotalGoalsPredictions.jsx/TotalGoalsBox";
 import useMarkTotalGoalsPrediction from "../../../../hooks/Admin/MarkPools/useMarkTotalGoalsPrediction";

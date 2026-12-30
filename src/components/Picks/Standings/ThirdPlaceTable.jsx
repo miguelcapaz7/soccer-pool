@@ -1,5 +1,3 @@
-import DraggableTeam from "./DraggableTeam.jsx";
-
 const ThirdPlaceTable = ({ teams, selectedTeams, toggleTeam }) => (
   <div className="card shadow-sm">
     <div className="card-body text-center">

@@ -1,4 +1,4 @@
-import { ROW_BG, totalBadgeClass, getPodiumStyle } from "../utils/leaderboardUtils";
+import { getPodiumStyle } from "../utils/leaderboardUtils";
 import "../assets/styles/Leaderboard.css"
 
 const LeaderboardCard = ({

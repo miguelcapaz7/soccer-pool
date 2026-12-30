@@ -1,4 +1,3 @@
-import React from "react";
 import useTotalGoalsPrediction from "../../../hooks/Picks/TotalGoalsPrediction/useTotalGoalsPrediction";
 import TotalGoalsBox from "../../../components/Picks/TotalGoalsPredictions.jsx/TotalGoalsBox";
 

@@ -1,5 +1,3 @@
-import React from "react";
-import Button from "../../Button.jsx";
 import GroupTable from "../../GroupTable.jsx";
 import MatchDayTable from "../GroupStage/MatchDayTable.jsx";
 import Bracket from "../KnockoutStage/Bracket.jsx";

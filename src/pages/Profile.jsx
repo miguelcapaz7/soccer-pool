@@ -1,5 +1,4 @@
 import useProfile from "../hooks/useProfile.js";
-import Button from "../components/Button.jsx";
 import MainLayout from "../layouts/MainLayout.jsx";
 
 const Profile = () => {

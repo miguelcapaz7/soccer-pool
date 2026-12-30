@@ -1,5 +1,4 @@
-import React from "react";
-import { ROW_BG, totalBadgeClass, PLACING_BADGE_CLASS } from "../utils/leaderboardUtils";
+import { totalBadgeClass } from "../utils/leaderboardUtils";
 import LeaderboardCard from "./LeaderboardCard";
 
 const LeaderboardTable = ({

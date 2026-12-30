@@ -1,5 +1,3 @@
-import { DndProvider } from "react-dnd";
-import { HTML5Backend } from "react-dnd-html5-backend";
 import GroupTable from "../../../../components/GroupTable";
 import ThirdPlaceTable from "../../../../components/Picks/Standings/ThirdPlaceTable";
 import useMarkStandings from "../../../../hooks/Admin/MarkPools/useMarkStandings";

@@ -1,4 +1,3 @@
-import React from "react";
 import useGroupStagePicks from "../../../hooks/Picks/GroupStage/useGroupStagePicks.js";
 import MatchDayTable from "../../../components/Picks/GroupStage/MatchDayTable.jsx";
 

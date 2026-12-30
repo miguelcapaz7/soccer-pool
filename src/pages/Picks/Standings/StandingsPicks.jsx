@@ -1,8 +1,3 @@
-import React from "react";
-import { DndProvider } from "react-dnd";
-import { MultiBackend } from "react-dnd-multi-backend";
-import { HTML5toTouch } from "rdndmb-html5-to-touch";
-import { HTML5Backend } from "react-dnd-html5-backend";
 import useStandingsPicks from "../../../hooks/Picks/Standings/useStandingsPicks.js";
 import GroupTable from "../../../components/GroupTable.jsx";
 import ThirdPlaceTable from "../../../components/Picks/Standings/ThirdPlaceTable.jsx";

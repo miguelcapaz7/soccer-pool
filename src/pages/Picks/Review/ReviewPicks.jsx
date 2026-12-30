@@ -1,4 +1,3 @@
-import React from "react";
 import useReviewPicks from "../../../hooks/Picks/Review/useReviewPicks.js";
 import ReviewSection from "../../../components/Picks/Review/ReviewSection.jsx";
 import { steps } from "../../../utils/Picks/Review/reviewUtils.js";
